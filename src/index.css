@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/vite";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+:root {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+* {
+  border-radius: 0 !important;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.text-fluid-hero {
+  font-size: clamp(3rem, 10vw, 8rem);
+}
